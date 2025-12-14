@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>Btbite | Gaming Store</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:black;
+    color:white;
+    overflow-x:hidden;
+}
+header{
+    padding:25px;
+    text-align:center;
+    border-bottom:3px solid #1E90FF;
+    position: sticky;
+    top:0;
+    background:black;
+    z-index:100;
+}
+.logo{
+    font-family:'Orbitron', sans-serif;
+    font-size:55px;
+    color:#1E90FF;
+    animation: glow 1.5s infinite alternate;
+}
+@keyframes glow{
+    from{ text-shadow:0 0 10px #00BFFF; }
+    to{ text-shadow:0 0 30px #1E90FF; }
+}
+nav{
+    margin-top:15px;
+}
+nav a{
+    color:white;
+    margin:5px;
+    text-decoration:none;
+    font-size:14px;
+}
+nav a:hover{color:#00BFFF;}
+.hero{
+    text-align:center;
+    padding:40px 20px;
+}
+.hero h1{
+    color:#1E90FF;
+    font-size:40px;
+}
+section{
+    padding:50px 20px;
+    max-width:900px;
+    margin:auto;
+}
+.game-box{
+    background:#0e0e0e;
+    border:2px solid #1E90FF;
+    border-radius:20px;
+    padding:30px;
+    margin-bottom:50px;
+}
+.game-title{
+    text-align:center;
+    margin-bottom:25px;
+}
+.game-title h2{
+    color:#1E90FF;
+    font-size:50px;
+    font-family: 'Orbitron', sans-serif;
+}
+.item{
+    background:black;
+    border:1px solid #1E90FF;
+    border-radius:15px;
+    padding:40px 20px;
+    text-align:center;
+    margin-bottom:30px;
+    transition:0.3s;
+}
+.item:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 25px #00BFFF;
+}
+.item h3{
+    color:#00BFFF;
+    font-size:24px;
+    margin-bottom:20px;
+}
+.btn{
+    margin-top:10px;
+    padding:15px;
+    width:60%;
+    background:#1E90FF;
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+}
+.btn:hover{background:#00BFFF;}
+.social{
+    margin-top:15px;
+    font-family: 'Orbitron', sans-serif;
+    font-size:16px;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+.social a{
+    color:#00BFFF;
+    text-decoration:none;
+    transition:0.3s;
+}
+.social a:hover{
+    color:#1E90FF;
+}
+footer{
+    border-top:3px solid #1E90FF;
+    text-align:center;
+    padding:25px;
+}
+footer a{
+    color:#1E90FF;
+    margin:10px;
+    text-decoration:none;
+}
+</style>
+</head>
+<body>
+<header>
+    <div class="logo">🔥 Btbite 🔥</div>
+    <nav>
+        <a href="#roblox">Roblox</a>
+        <a href="#freefire">Free Fire</a>
+        <a href="#valorant">Valorant</a>
+        <a href="#pes">PES</a>
+        <a href="#fifa">FIFA</a>
+        <a href="#fortnite">Fortnite</a>
+        <a href="#apex">Apex Legends</a>
+        <a href="#gta">GTA V</a>
+        <a href="#minecraft">Minecraft</a>
+        <a href="#cod">Call of Duty</a>
+        <a href="#lol">LoL</a>
+        <a href="#csgo">CS:GO</a>
+        <a href="#pubg">PUBG</a>
+        <a href="#rocket">Rocket League</a>
+        <a href="#overwatch">Overwatch</a>
+        <a href="#rainbow">Rainbow Six</a>
+        <a href="#mobilelegends">Mobile Legends</a>
+        <a href="#amongus">Among Us</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>THE BEST IN THE WORLD 🌍🔥</h1>
+</div>
+
+<!-- GAME BOX TEMPLATE -->
+<section id="roblox">
+  <div class="game-box">
+    <div class="game-title"><h2>ROBLOX</h2></div>
+    <div class="item">
+      <h3>100 Robux</h3>
+      <button class="btn" onclick="order('100 Robux')">Order</button>
+      <div class="social">
+        <a href="https://www.instagram.com/__n4g2" target="_blank">📸 Instagram</a>
+        <a href="https://wa.me/212612950568" target="_blank">📱 WhatsApp</a>
+        <a href="https://discord.com/users/27w8" target="_blank">💬 Discord</a>
+      </div>
+    </div>
+    <div class="item">
+      <h3>400 Robux</h3>
+      <button class="btn" onclick="order('400 Robux')">Order</button>
+      <div class="social">
+        <a href="https://www.instagram.com/__n4g2" target="_blank">📸 Instagram</a>
+        <a href="https://wa.me/212612950568" target="_blank">📱 WhatsApp</a>
+        <a href="https://discord.com/users/27w8" target="_blank">💬 Discord</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="freefire">
+  <div class="game-box">
+    <div class="game-title"><h2>FREE FIRE</h2></div>
+    <div class="item">
+      <h3>100 Diamonds</h3>
+      <button class="btn" onclick="order('100 Diamonds Free Fire')">Order</button>
+      <div class="social">
+        <a href="https://www.instagram.com/__n4g2" target="_blank">📸 Instagram</a>
+        <a href="https://wa.me/212612950568" target="_blank">📱 WhatsApp</a>
+        <a href="https://discord.com/users/27w8" target="_blank">💬 Discord</a>
+      </div>
+    </div>
+    <div class="item">
+      <h3>500 Diamonds</h3>
+      <button class="btn" onclick="order('500 Diamonds Free Fire')">Order</button>
+      <div class="social">
+        <a href="https://www.instagram.com/__n4g2" target="_blank">📸 Instagram</a>
+        <a href="https://wa.me/212612950568" target="_blank">📱 WhatsApp</a>
+        <a href="https://discord.com/users/27w8" target="_blank">💬 Discord</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- أضف باقي الألعاب بنفس النمط -->
+<section id="valorant">
+  <div class="game-box">
+    <div class="game-title"><h2>VALORANT</h2></div>
+    <div class="item">
+      <h3>475 VP</h3>
+      <button class="btn" onclick="order('475 VP Valorant')">Order</button>
+      <div class="social">
+        <a href="https://www.instagram.com/__n4g2" target="_blank">📸 Instagram</a>
+        <a href="https://wa.me/212612950568" target="_blank">📱 WhatsApp</a>
+        <a href="https://discord.com/users/27w8" target="_blank">💬 Discord</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+<p>© 2025 - Btbite</p>
+<a href="https://www.instagram.com/__n4g2">Instagram</a>
+<a href="https://wa.me/212612950568">WhatsApp</a>
+<a href="https://discord.com/users/27w8">Discord</a>
+</footer>
+
+<script>
+function order(type){
+  window.open("https://wa.me/212612950568?text=طلب " + type,"_blank");
+}
+</script>
+</body>
+</html>
